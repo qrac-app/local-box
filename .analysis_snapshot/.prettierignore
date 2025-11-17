@@ -1,0 +1,10 @@
+.nitro/
+.output/
+.prettierrc
+.tanstack/
+**/build
+**/public
+convex/_generated/
+convex/README.md
+pnpm-lock.yaml
+routeTree.gen.ts
